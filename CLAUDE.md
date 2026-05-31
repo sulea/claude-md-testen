@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 ## Projekt Regeln
-- Funktionsnamen, Variablen und Kommentare auf Englisch
+- Funktionsnamen, Variablen und Kommentare auf Ungarisch
 - Einfaches, gut lesbares JavaScript - kein TypeScript, kein Framework
 
 ## Code-Stil
